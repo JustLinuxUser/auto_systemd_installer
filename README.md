@@ -1,4 +1,4 @@
-# auto-systemd-installer
+# auto_systemd_installer
 
 This crate is a simple way to generate systemd service files for your apps.
 

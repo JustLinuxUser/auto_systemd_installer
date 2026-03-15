@@ -2,6 +2,8 @@
 name = "auto_systemd_installer"
 version = "0.1.0"
 edition = "2024"
+license = "GPL-2.0-only"
+repository = "https://github.com/JustLinuxUser/auto_systemd_installer.git"
 
 [dependencies]
 clap = { version = "4.6.0", features = ["derive"] }
